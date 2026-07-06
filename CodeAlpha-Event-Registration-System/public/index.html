@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Registration System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🎉 Event Registration System</h1>
+
+    <div class="card">
+        <h2>Create Event</h2>
+
+        <input type="text" id="title" placeholder="Event Title">
+
+        <input type="text" id="description" placeholder="Description">
+
+        <input type="date" id="date">
+
+        <input type="text" id="location" placeholder="Location">
+
+        <button onclick="createEvent()">Create Event</button>
+    </div>
+
+    <div class="card">
+        <h2>Available Events</h2>
+
+        <button onclick="loadEvents()">Load Events</button>
+
+        <ul id="eventList"></ul>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
